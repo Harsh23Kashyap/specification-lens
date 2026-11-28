@@ -28,7 +28,7 @@ For the native baseline, `.venv/bin/python scripts/acquire.py` acquires the exac
 
 `scripts/prepare.py` is the frozen fixture generator and is not needed to validate the saved evidence. New native witnesses and timings may differ; preserve their provenance separately.
 
-The pre-evaluation freeze is `28afcd434a8d902ef8722a40f6cd5a8a657ef092`, with hashes in `analysis/freeze.json`. Reproduction must keep unsupported/unknown statuses visible and retain all subjects. A protocol change requires an amendment and preserved earlier artifacts.
+The pre-evaluation freeze is `28afcd434a8d902ef8722a40f6cd5a8a657ef092`, with hashes in `analysis/freeze.json`. Its byte-identical public file tree is [commit `8317d7f`](https://github.com/Harsh23Kashyap/specification-lens/commit/8317d7fabac066110054a03027c306eb22c47c3c); `AMENDMENTS.md` records the GitHub email-privacy metadata reconstruction. Reproduction must keep unsupported/unknown statuses visible and retain all subjects. A protocol change requires an amendment and preserved earlier artifacts.
 
 ## Application
 
