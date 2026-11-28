@@ -45,4 +45,19 @@ The UI six-pillar review scored 20/24; see `website/UI-REVIEW.md` for individual
 
 The parent reviewed the explicit 88-path source/license/privacy allowlist. No raw PDFs, acquired native checkout/binaries, private application files, correspondence, credentials or QA screenshots are included. Official contact policy keeps joining/internship outreach on hold; no message was drafted or sent.
 
-Public CI, Pages deployment, hosted asset verification and official mobile/desktop PageSpeed measurements are pending first deployment. They will be recorded after execution; a local build is not treated as hosted delivery.
+[Public workbench](https://harsh23kashyap.github.io/specification-lens/) and [repository](https://github.com/Harsh23Kashyap/specification-lens) are live. The implementation measured below is `114ed8941d0de95ff28e061c6a5820e0cca586e0`, with [successful CI, build and Pages deployment](https://github.com/Harsh23Kashyap/specification-lens/actions/runs/46088601681). That commit replaces a computed-style font-scale read with the already recorded inline value. The scientific files, CSS and HTML remain unchanged by that optimization.
+
+All five hosted HTML, JavaScript, data, font and raw-run assets matched the local build byte-for-byte. Real hosted Chrome exercised the native and minimum witnesses, family/variant selection and the intention-negative control. Fresh Chrome and clean IAB both verified the final font-scale behavior at 390 pixels and 200% text: inline scale 2, large-text state true, heading 80px, document 390. The input hole and minimum witness were checked again in clean IAB. Text scale 100% and temporary viewports were restored. The actual hosted custom 404 response carries its recovery link.
+
+Official [PageSpeed report](https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-specification-lens/v6ikzi2fskpm1x0feqf0uq?form_factor=mobile), captured **28 November 2026 at 06:10:54 GMT+5:30**, Lighthouse 13.6.0:
+
+| Final measured device | Performance | Accessibility | Best practices | SEO | FCP / LCP | TBT | Displayed CLS | Speed Index |
+|---|---:|---:|---:|---:|---|---|---:|---|
+| Mobile, simulated Slow 4G Moto G Power | 98 | 100 | 100 | 100 | 948 / 948 ms | 0 ms | 0 | 3811 ms |
+| Desktop | 100 | 100 | 100 | 100 | 271 / 271 ms | 0 ms | 0.008 | 435 ms |
+
+These are one-run simulated lab measurements, with **no CrUX field data**. The earlier report scored 100 performance on both devices and identified a 9 ms named forced-layout read in `app.js`. The narrow inline-value change removed that named diagnostic; the final report above is retained even though mobile Speed Index varied and its score was 98. The two reports do not establish a causal speedup. The first report remains separately recorded; it is not substituted for the latest result.
+
+The remaining unscored cache insight estimates 37 KiB of savings from font/JS resources served with GitHub Pages’ 10-minute cache lifetime. Those provider response headers are outside this static site’s configuration. Desktop’s small 0.008 font-swap layout shift remains visible. No claim of zero layout shift on desktop, repeat-visit field performance or spoken accessibility follows from the scores.
+
+Final quality-record commits may follow the measured implementation. They update documentation only; the hosted frontend bundles remain byte-identical to the measured build. The final repository HEAD and final CI run are recorded in the delivery handoff.
