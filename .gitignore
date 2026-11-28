@@ -6,7 +6,6 @@ papers/
 source/
 analysis/*
 !analysis/freeze.json
-!analysis/reading-coverage.json
 website/qa/
 website/dist/
 *.log

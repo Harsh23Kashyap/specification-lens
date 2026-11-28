@@ -1,0 +1,8 @@
+{
+  "post_run_validation": true,
+  "membership_assertions": 34992,
+  "minimum_assertions": 48,
+  "written_paired_rows_checked": 12,
+  "differences": 0,
+  "script_sha256": "648dffb46286d0d0e60f4fadfd02e1081ba80dce8c64d245d25433078f9e84b4"
+}

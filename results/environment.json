@@ -1,0 +1,21 @@
+{
+  "started_utc": "2026-11-28T00:04:01.069282+00:00",
+  "freeze_commit": "28afcd434a8d902ef8722a40f6cd5a8a657ef092",
+  "native": {
+    "revision": "f615d44f2e45eb41a8faac3eb466afd5c987558d",
+    "archive_sha256": "a63be05c7ebb254535435c4ed5de9f0e88f6ce90aefd30d540738fe255b89b02",
+    "source_files_verified": 356,
+    "source_tree_sha256": "8d14e13a3cebba9d8a244824df24e46ae654e416d5e3f94127410c41ef35041c",
+    "binary_sha256": "f96d6822752f9742e8d276f903cca8e50fe7075e5e462099d74226e388f65ae9",
+    "rustc": "rustc 1.96.0 (ac68faa20 2026-05-25)"
+  },
+  "python": "3.14.7",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "z3": "Z3 version 4.15.4 - 64 bit",
+  "bounds": {
+    "max_len": 4,
+    "int_bound": 8,
+    "max_examples": 20,
+    "timeout_ms": 10000
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "source": "example/broken/src/spec.rs",
+  "source_sha256": "ff958cfaa2b6189c41c350ee24814ff8fe413c3730b8183ae580254cb60cc3fc",
+  "native": {
+    "elapsed_ms": 1201.821541,
+    "report": {
+      "all_ok": false,
+      "checks": 20,
+      "decls": [
+        {
+          "checks": [
+            {
+              "label": "consistency",
+              "status": {
+                "kind": "ok",
+                "note": "satisfiable; e.g. list = [-8] with r = -8"
+              }
+            },
+            {
+              "label": "existence",
+              "status": {
+                "kind": "ok",
+                "note": "no counterexample within the bounds"
+              }
+            },
+            {
+              "label": "unambiguity",
+              "status": {
+                "conflict_title": "",
+                "conflicts": [],
+                "example_input": null,
+                "examples": [
+                  "counterexample: list = [1, 0]  admits both  r = 0   and also   r = 1",
+                  "another: list = [0, -1]  admits both  r = -1   and also   r = 0",
+                  "another: list = [-1, -2]  admits both  r = -2   and also   r = -1"
+                ],
+                "how_many": "one of MANY counterexamples (20+ within the bounds: inputs in [-8, 8], sequences up to length 4)",
+                "kind": "problem",
+                "what": "AMBIGUOUS"
+              }
+            },
+            {
+              "label": "well-formedness",
+              "status": {
+                "kind": "not_applicable"
+              }
+            }
+          ],
+          "col": 12,
+          "file": 0,
+          "kind": "func",
+          "line": 7,
+          "name": "max_ambiguous"
+        },
+        {
+          "checks": [
+            {
+              "label": "consistency",
+              "status": {
+                "kind": "ok",
+                "note": "satisfiable; e.g. i = 1 with n = 1"
+              }
+            },
+            {
+              "label": "existence",
+              "status": {
+                "conflict_title": "at this input, this statement is unsatisfiable on its own:",
+                "conflicts": [
+                  [
+                    13,
+                    "cases { \u2026"
+                  ]
+                ],
+                "example_input": "i = 0",
+                "examples": [
+                  "counterexample: i = 0  (the precondition holds, no output satisfies the relation)"
+                ],
+                "how_many": "the ONLY counterexample within the bounds (inputs in [-8, 8], sequences up to length 4)",
+                "kind": "problem",
+                "what": "NO OUTPUT FOR SOME INPUT"
+              }
+            },
+            {
+              "label": "unambiguity",
+              "status": {
+                "kind": "ok",
+                "note": "no counterexample within the bounds"
+              }
+            },
+            {
+              "label": "well-formedness",
+              "status": {
+                "kind": "not_applicable"
+              }
+            }
+          ],
+          "col": 12,
+          "file": 0,
+          "kind": "func",
+          "line": 12,
+          "name": "abs_partial"
+        },
+        {
+          "checks": [
+            {
+              "label": "consistency",
+              "status": {
+                "kind": "ok",
+                "note": "satisfiable; e.g. v = [] with b = true"
+              }
+            },
+            {
+              "label": "existence",
+              "status": {
+                "conflict_title": "at this input, this statement is unsatisfiable on its own:",
+                "conflicts": [
+                  [
+                    22,
+                    "for i in 0..v.len() { v[i] <= v[i + 1]; }"
+                  ]
+                ],
+                "example_input": "v = [1]",
+                "examples": [
+                  "counterexample: v = [1]  (the precondition holds, no output satisfies the relation)",
+                  "another: v = [2]  (the precondition holds, no output satisfies the relation)",
+                  "another: v = [3]  (the precondition holds, no output satisfies the relation)"
+                ],
+                "how_many": "one of MANY counterexamples (20+ within the bounds: inputs in [-8, 8], sequences up to length 4)",
+                "kind": "problem",
+                "what": "NO OUTPUT FOR SOME INPUT"
+              }
+            },
+            {
+              "label": "unambiguity",
+              "status": {
+                "kind": "ok",
+                "note": "no counterexample within the bounds"
+              }
+            },
+            {
+              "label": "well-formedness",
+              "status": {
+                "conflict_title": "",
+                "conflicts": [],
+                "example_input": null,
+                "examples": [
+                  "counterexample: v = [0]  with  b = true  \u2014 violates: index 1 within length 1",
+                  "another: v = [-1]  with  b = true  \u2014 violates: index 1 within length 1",
+                  "another: v = [-2]  with  b = true  \u2014 violates: index 1 within length 1"
+                ],
+                "how_many": "one of MANY counterexamples (20+ within the bounds: inputs in [-8, 8], sequences up to length 4)",
+                "kind": "problem",
+                "what": "ILL-FORMED"
+              }
+            }
+          ],
+          "col": 12,
+          "file": 0,
+          "kind": "func",
+          "line": 20,
+          "name": "sorted_offbyone"
+        },
+        {
+          "checks": [
+            {
+              "label": "consistency",
+              "status": {
+                "kind": "ok",
+                "note": "satisfiable; e.g. list = [0] with r = 0"
+              }
+            },
+            {
+              "label": "existence",
+              "status": {
+                "kind": "ok",
+                "note": "no counterexample within the bounds"
+              }
+            },
+            {
+              "label": "unambiguity",
+              "status": {
+                "kind": "ok",
+                "note": "no counterexample within the bounds"
+              }
+            },
+            {
+              "label": "ensures 0",
+              "status": {
+                "conflict_title": "",
+                "conflicts": [],
+                "example_input": null,
+                "examples": [
+                  "counterexample: list = [0]  with  r = 0",
+                  "another: list = [-1]  with  r = -1",
+                  "another: list = [-2]  with  r = -2"
+                ],
+                "how_many": "one of MANY counterexamples (20+ within the bounds: inputs in [-8, 8], sequences up to length 4)",
+                "kind": "problem",
+                "what": "ENSURES VIOLATED"
+              }
+            },
+            {
+              "label": "well-formedness",
+              "status": {
+                "kind": "not_applicable"
+              }
+            }
+          ],
+          "col": 12,
+          "file": 0,
+          "kind": "func",
+          "line": 28,
+          "name": "max_pos"
+        },
+        {
+          "checks": [
+            {
+              "label": "consistency",
+              "status": {
+                "conflict_title": "these statements cannot hold together:",
+                "conflicts": [
+                  [
+                    35,
+                    "r == 1;"
+                  ],
+                  [
+                    36,
+                    "r == 2;"
+                  ]
+                ],
+                "example_input": "x = 0",
+                "examples": [],
+                "how_many": "no input/output satisfies the relation within the bounds",
+                "kind": "problem",
+                "what": "CONTRADICTION"
+              }
+            },
+            {
+              "label": "existence",
+              "status": {
+                "conflict_title": "at this input, these statements cannot hold together:",
+                "conflicts": [
+                  [
+                    35,
+                    "r == 1;"
+                  ],
+                  [
+                    36,
+                    "r == 2;"
+                  ]
+                ],
+                "example_input": "x = 0",
+                "examples": [
+                  "counterexample: x = 0  (the precondition holds, no output satisfies the relation)",
+                  "another: x = -1  (the precondition holds, no output satisfies the relation)",
+                  "another: x = -2  (the precondition holds, no output satisfies the relation)"
+                ],
+                "how_many": "one of 17 counterexamples within the bounds (inputs in [-8, 8], sequences up to length 4)",
+                "kind": "problem",
+                "what": "NO OUTPUT FOR SOME INPUT"
+              }
+            },
+            {
+              "label": "unambiguity",
+              "status": {
+                "kind": "ok",
+                "note": "no counterexample within the bounds"
+              }
+            },
+            {
+              "label": "well-formedness",
+              "status": {
+                "kind": "not_applicable"
+              }
+            }
+          ],
+          "col": 12,
+          "file": 0,
+          "kind": "func",
+          "line": 34,
+          "name": "two_values"
+        },
+        {
+          "checks": [
+            {
+              "label": "consistency",
+              "status": {
+                "kind": "ok",
+                "note": "satisfiable; e.g. x = -2, lo = -1, hi = 0 with r = -1"
+              }
+            },
+            {
+              "label": "existence",
+              "status": {
+                "kind": "ok",
+                "note": "no counterexample within the bounds"
+              }
+            },
+            {
+              "label": "unambiguity",
+              "status": {
+                "kind": "ok",
+                "note": "no counterexample within the bounds"
+              }
+            },
+            {
+              "label": "well-formedness",
+              "status": {
+                "kind": "not_applicable"
+              }
+            }
+          ],
+          "col": 12,
+          "file": 0,
+          "kind": "func",
+          "line": 41,
+          "name": "clamp_ok"
+        }
+      ],
+      "incomplete": 0
+    }
+  }
+}
