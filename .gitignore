@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+papers/
+source/
+analysis/*
+!analysis/freeze.json
+!analysis/reading-coverage.json
+website/qa/
+website/dist/
+*.log
+.DS_Store

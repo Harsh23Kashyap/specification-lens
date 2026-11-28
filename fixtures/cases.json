@@ -1,0 +1,929 @@
+{
+  "schema": 1,
+  "domain": [
+    0,
+    8
+  ],
+  "cases": [
+    {
+      "id": "minimum__complete",
+      "family": "minimum",
+      "title": "Minimum cap",
+      "split": "dev",
+      "variant": "complete",
+      "variant_label": "Complete",
+      "expression": [
+        "min",
+        "x",
+        "y"
+      ],
+      "source_sha256": "87bdd1430f04ac8ec84102c3ba8b970685d56ff9653bbae3e46ea95d3f74c540"
+    },
+    {
+      "id": "minimum__lower_bound",
+      "family": "minimum",
+      "title": "Minimum cap",
+      "split": "dev",
+      "variant": "lower_bound",
+      "variant_label": "Lower bound only",
+      "expression": [
+        "min",
+        "x",
+        "y"
+      ],
+      "source_sha256": "35038b5d22c7fbdb6316f8a25c1816597a8958a769b47cfc590d9fe412bfcfd0"
+    },
+    {
+      "id": "minimum__two_choices",
+      "family": "minimum",
+      "title": "Minimum cap",
+      "split": "dev",
+      "variant": "two_choices",
+      "variant_label": "Two choices",
+      "expression": [
+        "min",
+        "x",
+        "y"
+      ],
+      "source_sha256": "de145940c692d44f4b8e0a26cccbd65672b273cfe08027e535e070823fab2e9c"
+    },
+    {
+      "id": "minimum__missing_else",
+      "family": "minimum",
+      "title": "Minimum cap",
+      "split": "dev",
+      "variant": "missing_else",
+      "variant_label": "Missing else",
+      "expression": [
+        "min",
+        "x",
+        "y"
+      ],
+      "source_sha256": "5979ab49064fd830eaa48963be8e18af7bc2cccfce72c04ad19c260072f90ddf"
+    },
+    {
+      "id": "minimum__input_hole",
+      "family": "minimum",
+      "title": "Minimum cap",
+      "split": "dev",
+      "variant": "input_hole",
+      "variant_label": "One input hole",
+      "expression": [
+        "min",
+        "x",
+        "y"
+      ],
+      "source_sha256": "79569e703bcab1df5e1c8b1b7161e35bc92e3b48b252d3cb047a6999b3ea9580"
+    },
+    {
+      "id": "minimum__contradiction",
+      "family": "minimum",
+      "title": "Minimum cap",
+      "split": "dev",
+      "variant": "contradiction",
+      "variant_label": "Contradiction",
+      "expression": [
+        "min",
+        "x",
+        "y"
+      ],
+      "source_sha256": "fbcf83f4361be79dd5ab29839d559d5f7c53b9d00a1b3d6bf2d8f9dbed8fe638"
+    },
+    {
+      "id": "minimum__vacuous",
+      "family": "minimum",
+      "title": "Minimum cap",
+      "split": "dev",
+      "variant": "vacuous",
+      "variant_label": "Empty input domain",
+      "expression": [
+        "min",
+        "x",
+        "y"
+      ],
+      "source_sha256": "9fcf49030f54b1a4d813291691030617187c1283b9f5116565998cfcc313b6c9"
+    },
+    {
+      "id": "minimum__different_intent",
+      "family": "minimum",
+      "title": "Minimum cap",
+      "split": "dev",
+      "variant": "different_intent",
+      "variant_label": "Unique, different intent",
+      "expression": [
+        "min",
+        "x",
+        "y"
+      ],
+      "source_sha256": "0351b8c815f509c5fbd154dcb430f489bddb0b068ba9d9059d72874d8531f5a8"
+    },
+    {
+      "id": "sum_slot__complete",
+      "family": "sum_slot",
+      "title": "Sum slot",
+      "split": "dev",
+      "variant": "complete",
+      "variant_label": "Complete",
+      "expression": [
+        "mod",
+        [
+          "add",
+          "x",
+          "y"
+        ],
+        9
+      ],
+      "source_sha256": "a8aafe594d9839fa9c4521bc4b0825711eb964f00b92edc651cd5e5c936b6a2d"
+    },
+    {
+      "id": "sum_slot__lower_bound",
+      "family": "sum_slot",
+      "title": "Sum slot",
+      "split": "dev",
+      "variant": "lower_bound",
+      "variant_label": "Lower bound only",
+      "expression": [
+        "mod",
+        [
+          "add",
+          "x",
+          "y"
+        ],
+        9
+      ],
+      "source_sha256": "cb782cdd663cdc06eab59b9ab1d6552d452ff3f96d3e5bbd92d4a17c4f35018a"
+    },
+    {
+      "id": "sum_slot__two_choices",
+      "family": "sum_slot",
+      "title": "Sum slot",
+      "split": "dev",
+      "variant": "two_choices",
+      "variant_label": "Two choices",
+      "expression": [
+        "mod",
+        [
+          "add",
+          "x",
+          "y"
+        ],
+        9
+      ],
+      "source_sha256": "2fcf7e7891f3b4f65b2a56c0a61b6d1b33d29511b231aa662bb1868ea08150fb"
+    },
+    {
+      "id": "sum_slot__missing_else",
+      "family": "sum_slot",
+      "title": "Sum slot",
+      "split": "dev",
+      "variant": "missing_else",
+      "variant_label": "Missing else",
+      "expression": [
+        "mod",
+        [
+          "add",
+          "x",
+          "y"
+        ],
+        9
+      ],
+      "source_sha256": "2ce349758b3c92a4491c79f5b47714ad58c994732e95d16b6cf94e8a9fb4c477"
+    },
+    {
+      "id": "sum_slot__input_hole",
+      "family": "sum_slot",
+      "title": "Sum slot",
+      "split": "dev",
+      "variant": "input_hole",
+      "variant_label": "One input hole",
+      "expression": [
+        "mod",
+        [
+          "add",
+          "x",
+          "y"
+        ],
+        9
+      ],
+      "source_sha256": "f37313578fea8708b63dd2932fe6b5df676568dc81aa4735fbe02b99bb76cb73"
+    },
+    {
+      "id": "sum_slot__contradiction",
+      "family": "sum_slot",
+      "title": "Sum slot",
+      "split": "dev",
+      "variant": "contradiction",
+      "variant_label": "Contradiction",
+      "expression": [
+        "mod",
+        [
+          "add",
+          "x",
+          "y"
+        ],
+        9
+      ],
+      "source_sha256": "8cf843591bdd44e5169510618c6869e9a079c73f543c2b48b82af828c86782b7"
+    },
+    {
+      "id": "sum_slot__vacuous",
+      "family": "sum_slot",
+      "title": "Sum slot",
+      "split": "dev",
+      "variant": "vacuous",
+      "variant_label": "Empty input domain",
+      "expression": [
+        "mod",
+        [
+          "add",
+          "x",
+          "y"
+        ],
+        9
+      ],
+      "source_sha256": "4d8ed8038c886219038f34920624f0281ccd6ff4359a83d64a6cb28dcd91270a"
+    },
+    {
+      "id": "sum_slot__different_intent",
+      "family": "sum_slot",
+      "title": "Sum slot",
+      "split": "dev",
+      "variant": "different_intent",
+      "variant_label": "Unique, different intent",
+      "expression": [
+        "mod",
+        [
+          "add",
+          "x",
+          "y"
+        ],
+        9
+      ],
+      "source_sha256": "a530157b962165c310d8069b33431323cb0319e00cf3ab9277b0e86b865bd8b3"
+    },
+    {
+      "id": "remaining_budget__complete",
+      "family": "remaining_budget",
+      "title": "Remaining budget",
+      "split": "test",
+      "variant": "complete",
+      "variant_label": "Complete",
+      "expression": [
+        "max",
+        [
+          "sub",
+          "x",
+          "y"
+        ],
+        0
+      ],
+      "source_sha256": "eebf00c79b665e8da7f585e8440bbf9230ac551cf26969c255cb2503bea5bbed"
+    },
+    {
+      "id": "remaining_budget__lower_bound",
+      "family": "remaining_budget",
+      "title": "Remaining budget",
+      "split": "test",
+      "variant": "lower_bound",
+      "variant_label": "Lower bound only",
+      "expression": [
+        "max",
+        [
+          "sub",
+          "x",
+          "y"
+        ],
+        0
+      ],
+      "source_sha256": "c84c4fa1d5e0f3dadad2245c87224e9992170b03041ebc583a252327254db110"
+    },
+    {
+      "id": "remaining_budget__two_choices",
+      "family": "remaining_budget",
+      "title": "Remaining budget",
+      "split": "test",
+      "variant": "two_choices",
+      "variant_label": "Two choices",
+      "expression": [
+        "max",
+        [
+          "sub",
+          "x",
+          "y"
+        ],
+        0
+      ],
+      "source_sha256": "9581904ba2624003b2c241bbb8f724d0dd65bc3f283d82225b1e9c432546f9f6"
+    },
+    {
+      "id": "remaining_budget__missing_else",
+      "family": "remaining_budget",
+      "title": "Remaining budget",
+      "split": "test",
+      "variant": "missing_else",
+      "variant_label": "Missing else",
+      "expression": [
+        "max",
+        [
+          "sub",
+          "x",
+          "y"
+        ],
+        0
+      ],
+      "source_sha256": "27f47c1391eb5b5f4745a24d33ceb54659ddf40b97662ba08bf4d13477de4695"
+    },
+    {
+      "id": "remaining_budget__input_hole",
+      "family": "remaining_budget",
+      "title": "Remaining budget",
+      "split": "test",
+      "variant": "input_hole",
+      "variant_label": "One input hole",
+      "expression": [
+        "max",
+        [
+          "sub",
+          "x",
+          "y"
+        ],
+        0
+      ],
+      "source_sha256": "39b3394b13a1c9e8a2a7fca8673a9e8ab2ff0ef9f4155060a0579d8de3df78c9"
+    },
+    {
+      "id": "remaining_budget__contradiction",
+      "family": "remaining_budget",
+      "title": "Remaining budget",
+      "split": "test",
+      "variant": "contradiction",
+      "variant_label": "Contradiction",
+      "expression": [
+        "max",
+        [
+          "sub",
+          "x",
+          "y"
+        ],
+        0
+      ],
+      "source_sha256": "bbe1f6610f0e0d548e8d0eff21937f6ae2450003d1aa59861a41ed59dfbba589"
+    },
+    {
+      "id": "remaining_budget__vacuous",
+      "family": "remaining_budget",
+      "title": "Remaining budget",
+      "split": "test",
+      "variant": "vacuous",
+      "variant_label": "Empty input domain",
+      "expression": [
+        "max",
+        [
+          "sub",
+          "x",
+          "y"
+        ],
+        0
+      ],
+      "source_sha256": "b50c10bd91bf603d1426b25ef5717326f90588e063669ab56210013c1bd53dca"
+    },
+    {
+      "id": "remaining_budget__different_intent",
+      "family": "remaining_budget",
+      "title": "Remaining budget",
+      "split": "test",
+      "variant": "different_intent",
+      "variant_label": "Unique, different intent",
+      "expression": [
+        "max",
+        [
+          "sub",
+          "x",
+          "y"
+        ],
+        0
+      ],
+      "source_sha256": "98706887ed3311cbddb93fa2ad9ebea804a12bbbf9397e81acedc2f3d0433660"
+    },
+    {
+      "id": "priority__complete",
+      "family": "priority",
+      "title": "Priority merge",
+      "split": "test",
+      "variant": "complete",
+      "variant_label": "Complete",
+      "expression": [
+        "max",
+        "x",
+        "y"
+      ],
+      "source_sha256": "80a09059fb164a8fda5f4c5b4e508c39782d234297c402bce12d6b2df9c6e105"
+    },
+    {
+      "id": "priority__lower_bound",
+      "family": "priority",
+      "title": "Priority merge",
+      "split": "test",
+      "variant": "lower_bound",
+      "variant_label": "Lower bound only",
+      "expression": [
+        "max",
+        "x",
+        "y"
+      ],
+      "source_sha256": "0d833b30567ff6c9565d0dd6fc833cfa2a6e88cd15521feef912f3228ea40a1f"
+    },
+    {
+      "id": "priority__two_choices",
+      "family": "priority",
+      "title": "Priority merge",
+      "split": "test",
+      "variant": "two_choices",
+      "variant_label": "Two choices",
+      "expression": [
+        "max",
+        "x",
+        "y"
+      ],
+      "source_sha256": "626dcb41dee90c8708e45bf4eb6335cc972b33628ac01387df9c20a952683e1e"
+    },
+    {
+      "id": "priority__missing_else",
+      "family": "priority",
+      "title": "Priority merge",
+      "split": "test",
+      "variant": "missing_else",
+      "variant_label": "Missing else",
+      "expression": [
+        "max",
+        "x",
+        "y"
+      ],
+      "source_sha256": "f0c677f32853c43ba3f265923dcf37b0ac289fc2f0a10e75668414f085dd7848"
+    },
+    {
+      "id": "priority__input_hole",
+      "family": "priority",
+      "title": "Priority merge",
+      "split": "test",
+      "variant": "input_hole",
+      "variant_label": "One input hole",
+      "expression": [
+        "max",
+        "x",
+        "y"
+      ],
+      "source_sha256": "485e85de2c005fdfc0ff0f6c2e3e8aa07d86f8b7c71905d29d2e9532698bb57f"
+    },
+    {
+      "id": "priority__contradiction",
+      "family": "priority",
+      "title": "Priority merge",
+      "split": "test",
+      "variant": "contradiction",
+      "variant_label": "Contradiction",
+      "expression": [
+        "max",
+        "x",
+        "y"
+      ],
+      "source_sha256": "3481bf6c07d058ec69f4388b6266a16f17fca51386d4d1f00bfc4c19af87cb32"
+    },
+    {
+      "id": "priority__vacuous",
+      "family": "priority",
+      "title": "Priority merge",
+      "split": "test",
+      "variant": "vacuous",
+      "variant_label": "Empty input domain",
+      "expression": [
+        "max",
+        "x",
+        "y"
+      ],
+      "source_sha256": "aa517046dd00c184e97f907ce5ec5da090f07be3ec2ab6f084fe60ffecc84a7a"
+    },
+    {
+      "id": "priority__different_intent",
+      "family": "priority",
+      "title": "Priority merge",
+      "split": "test",
+      "variant": "different_intent",
+      "variant_label": "Unique, different intent",
+      "expression": [
+        "max",
+        "x",
+        "y"
+      ],
+      "source_sha256": "d90709ec066f9a922f3579d3aabc953869fd5f8f8e1ea87b9c5b534d75cec867"
+    },
+    {
+      "id": "proximity__complete",
+      "family": "proximity",
+      "title": "Proximity score",
+      "split": "test",
+      "variant": "complete",
+      "variant_label": "Complete",
+      "expression": [
+        "sub",
+        8,
+        [
+          "abs",
+          [
+            "sub",
+            "x",
+            "y"
+          ]
+        ]
+      ],
+      "source_sha256": "a17b126ba08a41132612ee0aae947f2c7ccfd2a1a8e0317acb8781a011037e1f"
+    },
+    {
+      "id": "proximity__lower_bound",
+      "family": "proximity",
+      "title": "Proximity score",
+      "split": "test",
+      "variant": "lower_bound",
+      "variant_label": "Lower bound only",
+      "expression": [
+        "sub",
+        8,
+        [
+          "abs",
+          [
+            "sub",
+            "x",
+            "y"
+          ]
+        ]
+      ],
+      "source_sha256": "f3aa143e760e908ccd1e1f0d7106dd50ee34c88ffd5200f145d9f2e3fab4769a"
+    },
+    {
+      "id": "proximity__two_choices",
+      "family": "proximity",
+      "title": "Proximity score",
+      "split": "test",
+      "variant": "two_choices",
+      "variant_label": "Two choices",
+      "expression": [
+        "sub",
+        8,
+        [
+          "abs",
+          [
+            "sub",
+            "x",
+            "y"
+          ]
+        ]
+      ],
+      "source_sha256": "7c8306b7db1c602de93e675c19f3dbe6dc8b8c1f3cc5b8d74bbef9632aaf4fed"
+    },
+    {
+      "id": "proximity__missing_else",
+      "family": "proximity",
+      "title": "Proximity score",
+      "split": "test",
+      "variant": "missing_else",
+      "variant_label": "Missing else",
+      "expression": [
+        "sub",
+        8,
+        [
+          "abs",
+          [
+            "sub",
+            "x",
+            "y"
+          ]
+        ]
+      ],
+      "source_sha256": "22cfda54bebb971b23b18277a2c96b49fa41a343276f955d0bead26cc91db731"
+    },
+    {
+      "id": "proximity__input_hole",
+      "family": "proximity",
+      "title": "Proximity score",
+      "split": "test",
+      "variant": "input_hole",
+      "variant_label": "One input hole",
+      "expression": [
+        "sub",
+        8,
+        [
+          "abs",
+          [
+            "sub",
+            "x",
+            "y"
+          ]
+        ]
+      ],
+      "source_sha256": "13e88e9f4cc4ebd7e3e980d7eca3439103b1317321d8a4a495705928a60b1da5"
+    },
+    {
+      "id": "proximity__contradiction",
+      "family": "proximity",
+      "title": "Proximity score",
+      "split": "test",
+      "variant": "contradiction",
+      "variant_label": "Contradiction",
+      "expression": [
+        "sub",
+        8,
+        [
+          "abs",
+          [
+            "sub",
+            "x",
+            "y"
+          ]
+        ]
+      ],
+      "source_sha256": "0d9e8b618518f37fc4c63024a21bc281df1223960029d2b9cebf3cb68418e64e"
+    },
+    {
+      "id": "proximity__vacuous",
+      "family": "proximity",
+      "title": "Proximity score",
+      "split": "test",
+      "variant": "vacuous",
+      "variant_label": "Empty input domain",
+      "expression": [
+        "sub",
+        8,
+        [
+          "abs",
+          [
+            "sub",
+            "x",
+            "y"
+          ]
+        ]
+      ],
+      "source_sha256": "7b46a06954c8acfa1ef9587590245c04fb3c4e91f8d144a274e250d05cc8c266"
+    },
+    {
+      "id": "proximity__different_intent",
+      "family": "proximity",
+      "title": "Proximity score",
+      "split": "test",
+      "variant": "different_intent",
+      "variant_label": "Unique, different intent",
+      "expression": [
+        "sub",
+        8,
+        [
+          "abs",
+          [
+            "sub",
+            "x",
+            "y"
+          ]
+        ]
+      ],
+      "source_sha256": "c5bc58d85736a4a8ca74cd12dd50296a5ff2696936b208c687cc33b0a3f35ae1"
+    },
+    {
+      "id": "route_slot__complete",
+      "family": "route_slot",
+      "title": "Route slot",
+      "split": "test",
+      "variant": "complete",
+      "variant_label": "Complete",
+      "expression": [
+        "mod",
+        [
+          "add",
+          [
+            "add",
+            [
+              "mul",
+              2,
+              "x"
+            ],
+            [
+              "mul",
+              3,
+              "y"
+            ]
+          ],
+          6
+        ],
+        9
+      ],
+      "source_sha256": "c7fa6c817643159d4a6a5f9ff3d2928724f6339de2092cced7c8392337655c68"
+    },
+    {
+      "id": "route_slot__lower_bound",
+      "family": "route_slot",
+      "title": "Route slot",
+      "split": "test",
+      "variant": "lower_bound",
+      "variant_label": "Lower bound only",
+      "expression": [
+        "mod",
+        [
+          "add",
+          [
+            "add",
+            [
+              "mul",
+              2,
+              "x"
+            ],
+            [
+              "mul",
+              3,
+              "y"
+            ]
+          ],
+          6
+        ],
+        9
+      ],
+      "source_sha256": "42a320f7cb16f712a299c097aff9280e3391a748f3f51dc133e4653a66c869b4"
+    },
+    {
+      "id": "route_slot__two_choices",
+      "family": "route_slot",
+      "title": "Route slot",
+      "split": "test",
+      "variant": "two_choices",
+      "variant_label": "Two choices",
+      "expression": [
+        "mod",
+        [
+          "add",
+          [
+            "add",
+            [
+              "mul",
+              2,
+              "x"
+            ],
+            [
+              "mul",
+              3,
+              "y"
+            ]
+          ],
+          6
+        ],
+        9
+      ],
+      "source_sha256": "89616ed46bf4c49b09253fac116b2900a6d4a020b5315fe83887cac7ecb71f52"
+    },
+    {
+      "id": "route_slot__missing_else",
+      "family": "route_slot",
+      "title": "Route slot",
+      "split": "test",
+      "variant": "missing_else",
+      "variant_label": "Missing else",
+      "expression": [
+        "mod",
+        [
+          "add",
+          [
+            "add",
+            [
+              "mul",
+              2,
+              "x"
+            ],
+            [
+              "mul",
+              3,
+              "y"
+            ]
+          ],
+          6
+        ],
+        9
+      ],
+      "source_sha256": "1dcec5d8f036e47eda59038d21a1b039e7dabd60efe2138975a86d31c9ac9413"
+    },
+    {
+      "id": "route_slot__input_hole",
+      "family": "route_slot",
+      "title": "Route slot",
+      "split": "test",
+      "variant": "input_hole",
+      "variant_label": "One input hole",
+      "expression": [
+        "mod",
+        [
+          "add",
+          [
+            "add",
+            [
+              "mul",
+              2,
+              "x"
+            ],
+            [
+              "mul",
+              3,
+              "y"
+            ]
+          ],
+          6
+        ],
+        9
+      ],
+      "source_sha256": "6182be3e22c56a45f055b205dcbd1365f2229f18440455635c2c393064db76f4"
+    },
+    {
+      "id": "route_slot__contradiction",
+      "family": "route_slot",
+      "title": "Route slot",
+      "split": "test",
+      "variant": "contradiction",
+      "variant_label": "Contradiction",
+      "expression": [
+        "mod",
+        [
+          "add",
+          [
+            "add",
+            [
+              "mul",
+              2,
+              "x"
+            ],
+            [
+              "mul",
+              3,
+              "y"
+            ]
+          ],
+          6
+        ],
+        9
+      ],
+      "source_sha256": "b313f9fb79b8902a31ec278cac19b5e8c5cb7b1c80e1e7a5ae1f7b8cb4ad0687"
+    },
+    {
+      "id": "route_slot__vacuous",
+      "family": "route_slot",
+      "title": "Route slot",
+      "split": "test",
+      "variant": "vacuous",
+      "variant_label": "Empty input domain",
+      "expression": [
+        "mod",
+        [
+          "add",
+          [
+            "add",
+            [
+              "mul",
+              2,
+              "x"
+            ],
+            [
+              "mul",
+              3,
+              "y"
+            ]
+          ],
+          6
+        ],
+        9
+      ],
+      "source_sha256": "04964a0c9abe548a3f75c2878cd5e94d604dbf8f5cd4618d45d138ca8d1a1c52"
+    },
+    {
+      "id": "route_slot__different_intent",
+      "family": "route_slot",
+      "title": "Route slot",
+      "split": "test",
+      "variant": "different_intent",
+      "variant_label": "Unique, different intent",
+      "expression": [
+        "mod",
+        [
+          "add",
+          [
+            "add",
+            [
+              "mul",
+              2,
+              "x"
+            ],
+            [
+              "mul",
+              3,
+              "y"
+            ]
+          ],
+          6
+        ],
+        9
+      ],
+      "source_sha256": "d43702dfc292b5cb64c1f55378b4b1827cf7474a61f6bf9b48b07d60303f0588"
+    }
+  ]
+}
