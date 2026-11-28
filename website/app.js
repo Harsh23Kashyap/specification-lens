@@ -320,9 +320,7 @@
   document.addEventListener("ui-content-restored", initSurface);
   function scaleView() {
     const scale = Number(
-      getComputedStyle(document.documentElement).getPropertyValue(
-        "--font-scale",
-      ) || 1,
+      document.documentElement.style.getPropertyValue("--font-scale") || 1,
     );
     document.body.dataset.largeType = String(scale >= 1.5);
   }
