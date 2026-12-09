@@ -36,4 +36,4 @@ Choose one of six function families and eight specification variants, move two i
 
 The “unique, different intent” variant demonstrates that determinacy and existence cannot establish intended behavior. Empty input domains and missing outputs have different states. The paired chart includes all twelve held-out subjects, including the eight ties.
 
-Harsh Kashyap and Codex produced this independent experiment. The original authors have not reviewed or endorsed it. Own code is MIT; the original Rust artifact’s MIT notice and Epilogue’s OFL notice are preserved separately.
+This is an independent experiment. The original authors have not reviewed or endorsed it. Own code is MIT; the original Rust artifact’s MIT notice and Epilogue’s OFL notice are preserved separately.
