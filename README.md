@@ -12,6 +12,9 @@ This uses the author’s Rust follow-on, pinned at `f615d44f2e45eb41a8faac3eb466
 
 Python 3.12+ is sufficient to validate the saved evidence and rebuild the application. A fresh native build additionally needs Rust/Cargo. No model, GPU, paid service, Lean or Verus is required.
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
