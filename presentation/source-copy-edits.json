@@ -4,7 +4,9 @@
   "files": {
     "README.md": {
       "before": "66137ae56d58a68fcaacb677862bf79f48e534924069302f64301786450bc196",
-      "after": "ec550f64f2d27fb89dbc6ac7b67adebbbd6fb9fa3a9143820ad995bfaf9c9715"
+      "after": "1a1a90ebd0b5a2753608a04a4e56d7be1fbcd09e2e8b6fb71bbdfd60d3362a53",
+      "website_navigation": "[Interactive review](https://harsh23kashyap.github.io/specification-lens/upgraded/)",
+      "before_navigation": "ec550f64f2d27fb89dbc6ac7b67adebbbd6fb9fa3a9143820ad995bfaf9c9715"
     },
     "ui-src/template.html": {
       "before": "349eafce29a62052c815ae0584ac1371606bf34b6d0888187015a66405066d44",

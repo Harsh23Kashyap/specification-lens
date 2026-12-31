@@ -1,5 +1,7 @@
 # Specification Lens
 
+[Interactive review](https://harsh23kashyap.github.io/specification-lens/upgraded/)
+
 An executed experiment around the released [rust-djinn](https://github.com/shenniger/rust-djinn) checker: find smaller numeric ambiguity witnesses and inspect a specification’s entire finite input/output relation.
 
 **Result:** 4 of 12 held-out ambiguous contracts had a smaller witness; 8 tied the best native displayed example. Median cost reduction was zero. The native checker already produced minimal numeric witnesses for most of the authored suite.
